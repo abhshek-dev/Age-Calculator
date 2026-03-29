@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-card">
+            <h1>Age Calculator</h1>
+            <p class="subtitle">Enter your date of birth</p>
+            
+            <form id="age-form">
+                <div class="input-group">
+                    <input type="date" id="dob" required max="">
+                </div>
+                <button type="submit" class="calculate-btn">Calculate Age</button>
+            </form>
+
+            <div class="result-container" id="result-container" style="display: none;">
+                <div class="result-box">
+                    <span class="number" id="res-years">0</span>
+                    <span class="label">Years</span>
+                </div>
+                <div class="result-box">
+                    <span class="number" id="res-months">0</span>
+                    <span class="label">Months</span>
+                </div>
+                <div class="result-box">
+                    <span class="number" id="res-days">0</span>
+                    <span class="label">Days</span>
+                </div>
+            </div>
+            <p id="error-msg" class="error-msg"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
